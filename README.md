@@ -51,4 +51,19 @@ The completed notebook reported the following results on 25,000 test reviews:
 
 <img width="1800" height="1500" alt="confusion_matrix" src="https://github.com/user-attachments/assets/05bcbaee-e1f2-4579-a77e-fec6fc54ba01" />
 
+**FUTURE SCOPES:** 
+• Test the model on reviews from other sources to examine generalisation. 
+• Compare Logistic Regression with Naive Bayes and Support Vector Machines. 
+• Experiment with word n-grams and different TF-IDF settings. 
+• Explore context-aware models such as recurrent neural networks and transformer-based models.
+
+**REFERENCES:** 
+1. Maas, A. L., Daly, R. E., Pham, P. T., Huang, D., Ng, A. Y., and Potts, C. (2011). Learning Word Vectors for 
+Sentiment Analysis. Proceedings of the 49th Annual Meeting of the Association for Computational Linguistics: 
+Human Language Technologies, 142–150. 
+2. Pedregosa, F., et al. (2011). Scikit-learn: Machine Learning in Python. Journal of Machine Learning Research, 12, 
+2825–2830. 
+3. Scikit-learn Developers. TfidfVectorizer documentation. Scikit-learn. 
+4. Scikit-learn Developers. LogisticRegression documentation. Scikit-learn. 
+5. Scikit-learn Developers. Classification metrics and confusion matrix documentation. Scikit-learn. 
 
