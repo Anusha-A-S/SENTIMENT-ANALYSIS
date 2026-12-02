@@ -44,10 +44,10 @@ incorrect predictions for both classes.
 
 **OUTPUTS:**
 The completed notebook reported the following results on 25,000 test reviews: 
-Accuracy: 0.9002 (90.02%) 
-Positive-class precision: 0.8964 (89.64%) 
-Positive-class recall: 0.9049 (90.49%) 
-Positive-class F1-score: 0.9006 (90.06%).
+• Accuracy: 0.9002 (90.02%),
+• Positive-class precision: 0.8964 (89.64%),
+• Positive-class recall: 0.9049 (90.49%),
+• Positive-class F1-score: 0.9006 (90.06%).
 
 <img width="1800" height="1500" alt="confusion_matrix" src="https://github.com/user-attachments/assets/05bcbaee-e1f2-4579-a77e-fec6fc54ba01" />
 
